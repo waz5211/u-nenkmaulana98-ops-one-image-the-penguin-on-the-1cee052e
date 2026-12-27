@@ -1,6 +1,8 @@
 # One Image: The Penguin on the Night Shift at the Tiny Lighthouse
 
 [![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e)
+![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/waz5211/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/rank.svg)
+![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/waz5211/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e/reward.svg)
 
 A program that draws one funny, warm picture: a very round penguin
 squeezed into the lamp room of a lighthouse far too small for him,
